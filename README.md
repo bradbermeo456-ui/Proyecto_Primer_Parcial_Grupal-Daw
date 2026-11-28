@@ -1,5 +1,9 @@
-# Proyecto_Primer_Parcial_Grupal---Daw-
-Proyecto grupal - Diseñar sitio web con html, css y javascript de forma grupal
-Integrantes del grupo
-Brad Roy Bermeo Olvera
-Michael Sebastian Ponce Sanchez
+# Proyecto Grupal del Primer Parcial
+
+Asignatura: Desarrollo de Aplicaciones Web
+
+Diseño de un sitio web utilizando HTML, CSS y JavaScript.
+
+## Integrantes
+- Brad Roy Bermeo Olvera
+- Michael Sebastián Ponce Sánchez
